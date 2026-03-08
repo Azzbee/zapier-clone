@@ -1,0 +1,7 @@
+{
+  "name": "Notion",
+  "description": "This is a connector for notion.",
+  "auth_type": "api_key",
+  "events": ["new_event", "update_event"],
+  "actions": ["send_message", "create_record"]
+}

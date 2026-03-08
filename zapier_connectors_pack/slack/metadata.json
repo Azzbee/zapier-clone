@@ -1,0 +1,7 @@
+{
+  "name": "Slack",
+  "description": "This is a connector for slack.",
+  "auth_type": "api_key",
+  "events": ["new_event", "update_event"],
+  "actions": ["send_message", "create_record"]
+}

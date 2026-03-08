@@ -1,0 +1,7 @@
+{
+  "name": "Airtable",
+  "description": "This is a connector for airtable.",
+  "auth_type": "api_key",
+  "events": ["new_event", "update_event"],
+  "actions": ["send_message", "create_record"]
+}
